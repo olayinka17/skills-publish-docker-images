@@ -25,4 +25,4 @@ jobs:
       - name: Build and push Docker image
         run: |
           dcker build . --tag ghcr.io/olayinka17/skills-publish-docker-images/stackoverflown:main
-          docker push ghcr.io/olayinka!7/skills-publish-docker-images/stackoverflown: main
+          docker push ghcr.io/olayinka!7/skills-publish-docker-images/stackoverflown:main
